@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Orçamento de Reforma</title>
+</head>
+<body>
+
+<h2>Gerar orçamento de reforma</h2>
+
+<form id="form">
+  <input type="text" placeholder="Tipo de reforma" id="tipo" required><br><br>
+  <input type="number" placeholder="Área (m²)" id="area" required><br><br>
+  
+  <select id="padrao">
+    <option value="basico">Básico</option>
+    <option value="medio">Médio</option>
+    <option value="alto">Alto</option>
+  </select><br><br>
+
+  <button type="submit">Gerar análise</button>
+</form>
+
+<div id="resultado"></div>
+
+<script>
+document.getElementById('form').addEventListener('submit', async (e) => {
+  e.preventDefault();
+
+  document.getElementById('resultado').innerHTML = `
+    <p>✅ Análise concluída</p>
+    <p>🔓 Acesse o orçamento completo</p>
+  `;
+});
+</script>
+
+</body>
+</html>
